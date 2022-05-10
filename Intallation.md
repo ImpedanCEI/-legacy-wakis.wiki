@@ -1,3 +1,4 @@
+#How to install WarpX
 
 This page contains a summary of the tutorial in https://warpx.readthedocs.io/en/latest/install/cmake.html#compile on how to intall WarpX for developers.
 
